@@ -1,0 +1,13 @@
+{
+  "name": "blenaxis",
+  "private": true,
+  "packageManager": "pnpm@10.6.5",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "start": "pnpm --filter web start",
+    "lint": "pnpm --filter web lint",
+    "db:push": "pnpm --filter web db:push",
+    "install:env": "bash scripts/cloud-agent-install.sh"
+  }
+}
